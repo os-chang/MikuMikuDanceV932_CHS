@@ -25,7 +25,7 @@ Simplified Chinese localization for MikuMikuDance 9.32.
 ### 亮点
 
 - **跟随官方版本发布汉化** —— MMD 官方出新版本，这里就会跟进做新版本的汉化。不是一次性快照，是长期维护。
-- **优化导入项目文件的体验** —— 导入 `.pmm` 项目时，错误信息会同时显示日文模式与英文模式下的模型名；编码按字节特征自动识别（UTF-8 / Shift-JIS / GBK），日文模型名不再乱码；加载对话框的三个按钮也已汉化。
+- **优化导入项目文件的体验** —— 导入 `.pmm` 项目时，错误信息会同时显示英文模型名与日文模型名，名字直接读自 MMD 的模型记录，多模型逐个处理时不会错位；编码按字节特征自动识别（UTF-8 / Shift-JIS / GBK），日文模型名不再乱码；加载对话框的三个按钮也已汉化。
 - **即将推出 Ray-MMD 汉化** —— Ray-MMD 的汉化正在准备中，不久后发布。
 
 ### 一并汉化的 MMEffect
@@ -87,10 +87,11 @@ created and maintained by **os-chang**.
 - **Tracks official MMD releases** — when MMD ships a new version, a matching
   localization is produced here. This is an actively maintained project, not a
   one-off snapshot.
-- **Better project import** — when loading `.pmm` files, error messages show the
-  model name from both the Japanese and English code paths. Encoding is detected
-  from the byte pattern (UTF-8 / Shift-JIS / GBK), so Japanese model names no
-  longer turn into mojibake. The load dialog buttons are translated too.
+- **Better project import** — when loading `.pmm` files, error messages show both
+the English and Japanese model names. They are read directly from MMD's own model
+record, so processing several models in a row never shows the wrong name.
+Encoding is detected from the byte pattern (UTF-8 / Shift-JIS / GBK), so Japanese
+names no longer turn into mojibake. The load dialog buttons are translated too.
 - **Ray-MMD localization coming soon** — work on Ray-MMD is underway and will be
   released in the near future.
 

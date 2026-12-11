@@ -1,12 +1,13 @@
 /* chs_plugin.c - Simplified Chinese localization plugin for MikuMikuDance 9.32
  *
- * Provides menu translation, an About dialog with clickable links, and UTF-8
- * decoding for text that would otherwise be garbled. None of these touch
- * rendering, file loading, or application logic.
+ * Provides menu translation, an About dialog, automatic text-encoding
+ * detection, and bilingual model names in the project-load error dialog.
+ * The model names are read straight from MMD's own record (the sprintf_s
+ * argument), so the dialog always matches the model being processed.
  */
 #include <windows.h>
-#include <commctrl.h>
 #include <stdio.h>
+#include <commctrl.h>
 #include <string.h>
 #include "iathook.h"
 
@@ -154,79 +155,74 @@ static int WINAPI hookMultiByteToWideChar(UINT cp, DWORD flags, LPCSTR text, int
     return realMultiByteToWideChar(cp, flags, text, bytes, out, out_size);
 }
 
-/* Capture project-file data so model names can be shown with their paths. */
-#define PMM_CACHE (4 * 1024 * 1024)
-static char *g_pmm;
-static size_t g_pmm_len;
-static char g_extra[2048];
+/* MMD keeps two names per model: +0x5 (shown in Japanese mode) and +0x105
+ * (shown in English mode), 0x100 bytes apart in the same record. The error
+ * text is built with sprintf_s(buf, 0x100, fmt, name2_ptr), so the pointer
+ * reaches us in r9. Capturing it lets us read the sibling name directly from
+ * the record instead of guessing from the file cache. */
+void *g_name2_ptr = NULL;
+void *g_real_sprintf_s = NULL;
 
-typedef int (__cdecl *ReadFn)(int, void *, unsigned int);
-static ReadFn real_read;
-
-static int __cdecl hook_read(int fd, void *buf, unsigned int count)
+__attribute__((naked)) static void sprintf_stub(void)
 {
-    int n = real_read(fd, buf, count);
-    if (n > 0 && g_pmm) {
-        size_t room = PMM_CACHE - g_pmm_len;
-        if (room > (size_t)n) {
-            memcpy(g_pmm + g_pmm_len, buf, n);
-            g_pmm_len += n;
-        }
-    }
-    return n;
+    __asm__ __volatile__(
+        "movq %r9, g_name2_ptr(%rip)\n\t"
+        "jmp *g_real_sprintf_s(%rip)\n\t"
+    );
 }
 
-/* Error text is set via SetWindowTextA by the dialog procedure.
- * pmm model entry stores: <len><name1> <len><name2> <256-byte path>
- * name1 (+0x5)   is what Japanese-mode error shows
- * name2 (+0x105) is what English-mode error shows
- * Combine both so either mode displays both names. */
+static int printable_run(const char *p, size_t max, size_t *len_out)
+{
+    const char *nul = (const char *)memchr(p, 0, max);
+    if (!nul) return 0;
+    size_t n = (size_t)(nul - p);
+    if (n == 0) return 0;
+    for (size_t i = 0; i < n; i++) {
+        unsigned char c = (unsigned char)p[i];
+        if (c < 0x20) return 0;
+    }
+    *len_out = n;
+    return 1;
+}
+
 static void build_model_error(char *dst, size_t dst_size, const char *text)
 {
     strncpy_s(dst, dst_size, text, _TRUNCATE);
-    if (!g_pmm || !strstr(text, "Cannot open")) return;
-    if (strstr(text, " (")) return;   /* already combined */
+    if (!g_name2_ptr) return;
+    if (strstr(text, " (")) return;                 /* already combined */
 
-    /* Scan for a pair of short length-prefixed ASCII names near the start. */
-    const char *p = g_pmm;
-    const char *end = g_pmm + g_pmm_len;
-    while (p + 2 < end && p < g_pmm + 0x2000) {
-        unsigned char n1 = (unsigned char)*p;
-        if (n1 >= 1 && n1 <= 0x40 && p + 1 + n1 + 1 < end) {
-            const char *a = p + 1;
-            int ok = 1;
-            for (unsigned char k = 0; k < n1; k++) {
-                unsigned char c = (unsigned char)a[k];
-                if (c < 0x20 || c > 0x7e) { ok = 0; break; }
-            }
-            if (ok) {
-                unsigned char n2 = (unsigned char)a[n1];
-                if (n2 >= 1 && n2 <= 0x40 && a + n1 + 1 + n2 <= end) {
-                    const char *b = a + n1 + 1;
-                    int ok2 = 1;
-                    for (unsigned char k = 0; k < n2; k++) {
-                        unsigned char c = (unsigned char)b[k];
-                        if (c < 0x20 || c > 0x7e) { ok2 = 0; break; }
-                    }
-                    if (ok2 && n1 != n2) {
-                        char first[64], second[64];
-                        memcpy(first, a, n1); first[n1] = 0;
-                        memcpy(second, b, n2); second[n2] = 0;
-                        /* Keep the model name that already appears in text as primary. */
-                        const char *primary = strstr(text, first) ? first : second;
-                        const char *extra   = (primary == first) ? second : first;
-                        const char *pfx = "Cannot open the model file:";
-                        if (strncmp(text, pfx, strlen(pfx)) == 0)
-                            _snprintf_s(dst, dst_size, _TRUNCATE, "%s%s (%s)", pfx, primary, extra);
-                        else
-                            _snprintf_s(dst, dst_size, _TRUNCATE, "%s (%s)", primary, extra);
-                        return;
-                    }
-                }
-            }
-        }
-        p++;
+    const char *prefix = "Cannot open the model file:";
+    const char *name1, *name2;
+
+    if (strncmp(text, prefix, strlen(prefix)) == 0) {
+        /* English branch passes name2 (r13, +0x105). */
+        name2 = (const char *)g_name2_ptr;
+        name1 = name2 - 0x100;
+    } else if (text[0] == '"') {
+        /* Japanese branch passes name1 (r12, +0x5). */
+        name1 = (const char *)g_name2_ptr;
+        name2 = name1 + 0x100;
+    } else {
+        return;
     }
+
+    size_t l1 = 0, l2 = 0;
+    if (!printable_run(name1, 0x100, &l1)) return;
+    if (!printable_run(name2, 0x100, &l2)) return;
+    if (l1 == 0 || l2 == 0) return;
+
+    if (strncmp(text, prefix, strlen(prefix)) == 0)
+        _snprintf_s(dst, dst_size, _TRUNCATE, "%s%s (%s)", prefix, name2, name1);
+    else
+        _snprintf_s(dst, dst_size, _TRUNCATE, "%s (%s)", name1, name2);
+}
+
+/* True when the text carries Shift-JIS bytes (Japanese model names). */
+static int has_high_byte(const char *s)
+{
+    for (; *s; s++)
+        if ((unsigned char)*s >= 0x80) return 1;
+    return 0;
 }
 
 /* About dialog */
@@ -249,7 +245,7 @@ static SetWindowTextAFn realSetWindowTextA;
 static BOOL WINAPI hookSetWindowTextA(HWND hwnd, LPCSTR text)
 {
     if (text && (strncmp(text, "Cannot open the model file:", 27) == 0 ||
-                 strncmp(text, "\x22%", 2) == 0)) {
+                 (text[0] == '"' && strchr(text + 1, '"') != NULL))) {
         /* Translate this dialog's buttons (IDs 0x2af..0x2b2). */
         HWND dlg = GetParent(hwnd);
         if (dlg) {
@@ -262,10 +258,26 @@ static BOOL WINAPI hookSetWindowTextA(HWND hwnd, LPCSTR text)
             for (size_t i = 0; i < sizeof items / sizeof items[0]; i++)
                 SetDlgItemTextW(dlg, items[i].id, items[i].zh);
         }
+
         char merged[2048];
         build_model_error(merged, sizeof merged, text);
-        if (strcmp(merged, text) != 0)
+        if (strcmp(merged, text) != 0) {
+            if (has_high_byte(merged)) {
+                /* Japanese names are Shift-JIS: hand the control wide text. */
+                int need = MultiByteToWideChar(932, 0, merged, -1, NULL, 0);
+                if (need > 0) {
+                    WCHAR *w = (WCHAR *)HeapAlloc(GetProcessHeap(), 0,
+                                                  (SIZE_T)need * sizeof(WCHAR));
+                    if (w) {
+                        MultiByteToWideChar(932, 0, merged, -1, w, need);
+                        BOOL ok = SetWindowTextW(hwnd, w);
+                        HeapFree(GetProcessHeap(), 0, w);
+                        return ok;
+                    }
+                }
+            }
             return realSetWindowTextA(hwnd, merged);
+        }
     }
     return realSetWindowTextA(hwnd, text);
 }
@@ -305,10 +317,7 @@ BOOL WINAPI DllMain(HINSTANCE module, DWORD reason, LPVOID reserved)
     if (reason == DLL_PROCESS_ATTACH) {
         DisableThreadLibraryCalls(module);
         load_dictionary();
-        g_pmm = (char *)HeapAlloc(GetProcessHeap(), 0, PMM_CACHE);
-        if (g_pmm) g_pmm[0] = 0;
         HMODULE exe = GetModuleHandleA(NULL);
-        real_read = (ReadFn)iat_hook(exe, "MSVCR90.dll", "_read", hook_read);
         realCreateWindowExA = (CreateWindowExAFn)
             iat_hook(exe, "USER32.dll", "CreateWindowExA", hookCreateWindowExA);
         realMultiByteToWideChar = (MultiByteToWideCharFn)
@@ -317,6 +326,7 @@ BOOL WINAPI DllMain(HINSTANCE module, DWORD reason, LPVOID reserved)
             iat_hook(exe, "USER32.dll", "MessageBoxA", hookMessageBoxA);
         realSetWindowTextA = (SetWindowTextAFn)
             iat_hook(exe, "USER32.dll", "SetWindowTextA", hookSetWindowTextA);
+        g_real_sprintf_s = iat_hook(exe, "MSVCR90.dll", "sprintf_s", sprintf_stub);
     }
     return TRUE;
 }
