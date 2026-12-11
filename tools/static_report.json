@@ -1,0 +1,2148 @@
+{
+ "ascii": [
+  [
+   "0x12a3c4",
+   "global",
+   "全局"
+  ],
+  [
+   "0x12a3cc",
+   "local",
+   "局部"
+  ],
+  [
+   "0x12a3d8",
+   "Recording(Esc:Stop)",
+   "录制中(Esc:停止)"
+  ],
+  [
+   "0x12a410",
+   "fps",
+   "帧"
+  ],
+  [
+   "0x12a420",
+   "1fps or less",
+   "1帧以下"
+  ],
+  [
+   "0x12a440",
+   "frame (",
+   "帧 ("
+  ],
+  [
+   "0x12a5dc",
+   "camera",
+   "相机"
+  ],
+  [
+   "0x12a5e4",
+   "light",
+   "照明"
+  ],
+  [
+   "0x12a650",
+   "rotation",
+   "旋转"
+  ],
+  [
+   "0x12a670",
+   "view angle",
+   "视角"
+  ],
+  [
+   "0x12a6b8",
+   "camera/light/accessory",
+   "相机/照明/配件"
+  ],
+  [
+   "0x12a73c",
+   "non",
+   "无"
+  ],
+  [
+   "0x12a8c0",
+   "full screen(Alt+Enter)",
+   "全屏显示(Alt+Enter)"
+  ],
+  [
+   "0x12a91c",
+   "undo",
+   "撤销"
+  ],
+  [
+   "0x12a924",
+   "redo",
+   "重做"
+  ],
+  [
+   "0x12a938",
+   "current",
+   "当前"
+  ],
+  [
+   "0x12a940",
+   "v-sel",
+   "竖选"
+  ],
+  [
+   "0x12a948",
+   "delete",
+   "删除"
+  ],
+  [
+   "0x12a950",
+   "copy",
+   "复制"
+  ],
+  [
+   "0x12a958",
+   "paste",
+   "粘贴"
+  ],
+  [
+   "0x12a960",
+   "revers",
+   "反转"
+  ],
+  [
+   "0x12a968",
+   "range-sel",
+   "范围选择"
+  ],
+  [
+   "0x12a974",
+   "expand",
+   "展开"
+  ],
+  [
+   "0x12a97c",
+   "liner",
+   "线性"
+  ],
+  [
+   "0x12a984",
+   "load",
+   "读取"
+  ],
+  [
+   "0x12a98c",
+   "shadow",
+   "阴影"
+  ],
+  [
+   "0x12a998",
+   "Add-syn",
+   "附加"
+  ],
+  [
+   "0x12a9a8",
+   "register",
+   "登记"
+  ],
+  [
+   "0x12a9b4",
+   "reset",
+   "重置"
+  ],
+  [
+   "0x12a9c0",
+   "perspect",
+   "透视"
+  ],
+  [
+   "0x12a9d0",
+   "off",
+   "关"
+  ],
+  [
+   "0x12a9d4",
+   "mode1",
+   "模式1"
+  ],
+  [
+   "0x12a9dc",
+   "mode2",
+   "模式2"
+  ],
+  [
+   "0x12a9e4",
+   "front",
+   "前"
+  ],
+  [
+   "0x12a9ec",
+   "back",
+   "后"
+  ],
+  [
+   "0x12a9f4",
+   "top",
+   "顶"
+  ],
+  [
+   "0x12a9f8",
+   "left",
+   "左"
+  ],
+  [
+   "0x12aa00",
+   "right",
+   "右"
+  ],
+  [
+   "0x12aa08",
+   "btm",
+   "底"
+  ],
+  [
+   "0x12aa0c",
+   "play",
+   "播放"
+  ],
+  [
+   "0x12aa14",
+   "track",
+   "追踪"
+  ],
+  [
+   "0x12aa1c",
+   "select",
+   "选择"
+  ],
+  [
+   "0x12aa24",
+   "rotate",
+   "旋转"
+  ],
+  [
+   "0x12aa2c",
+   "move",
+   "移动"
+  ],
+  [
+   "0x12aa38",
+   "BOX-sel",
+   "框选"
+  ],
+  [
+   "0x12aa40",
+   "select all",
+   "全选"
+  ],
+  [
+   "0x12aa50",
+   "unregisted",
+   "未登记"
+  ],
+  [
+   "0x12aa60",
+   "physics",
+   "物理"
+  ],
+  [
+   "0x12aa68",
+   "dist",
+   "距离"
+  ],
+  [
+   "0x12aa70",
+   "To model",
+   "到模型"
+  ],
+  [
+   "0x12aa7c",
+   "info",
+   "信息"
+  ],
+  [
+   "0x12aa88",
+   "low pow",
+   "省电"
+  ],
+  [
+   "0x12aa90",
+   "axis",
+   "轴"
+  ],
+  [
+   "0x12aa98",
+   "set",
+   "设"
+  ],
+  [
+   "0x12aaa0",
+   "Fshadow",
+   "地影"
+  ],
+  [
+   "0x12aac8",
+   "gravity",
+   "重力"
+  ],
+  [
+   "0x12aad0",
+   "s shadow",
+   "自阴影"
+  ],
+  [
+   "0x12aaf8",
+   "file(&F)",
+   "文件(&F)"
+  ],
+  [
+   "0x12ab08",
+   "new(&N)",
+   "新(&N)"
+  ],
+  [
+   "0x12ab10",
+   "open(&O)",
+   "打开(&O)"
+  ],
+  [
+   "0x12ab20",
+   "save(&S)",
+   "保存(&S)"
+  ],
+  [
+   "0x12ab30",
+   "save as(&A)",
+   "另存为(&A)"
+  ],
+  [
+   "0x12ab40",
+   "render to AVI file(&V)",
+   "导出AVI视频(&V)"
+  ],
+  [
+   "0x12ab58",
+   "render to picture file(&B)",
+   "导出图片序列(&B)"
+  ],
+  [
+   "0x12ab78",
+   "load pose data(&P)",
+   "读取姿势数据(&P)"
+  ],
+  [
+   "0x12ab90",
+   "save pose data(&Q)",
+   "保存姿势数据(&Q)"
+  ],
+  [
+   "0x12aba8",
+   "load motion data(&M)",
+   "读取动作数据(&M)"
+  ],
+  [
+   "0x12abc0",
+   "save motion data(&L)",
+   "保存动作数据(&L)"
+  ],
+  [
+   "0x12abd8",
+   "load WAV file(&W)",
+   "读取WAV音频(&W)"
+  ],
+  [
+   "0x12abf0",
+   "play WAV with frame(&F)",
+   "逐帧播放WAV(&F)"
+  ],
+  [
+   "0x12ac08",
+   "not play WAV file(&D)",
+   "不播放WAV(&D)"
+  ],
+  [
+   "0x12ac20",
+   "set default folder to previous(&E)",
+   "默认目录设为上次位置(&E)"
+  ],
+  [
+   "0x12ac48",
+   "Exit(&X)",
+   "退出(&X)"
+  ],
+  [
+   "0x12ac58",
+   "edit(&D)",
+   "编辑(&D)"
+  ],
+  [
+   "0x12ac68",
+   "bone camera numeric input(&O)",
+   "骨骼/相机数值输入(&O)"
+  ],
+  [
+   "0x12ac88",
+   "bone camera angle initialize(&Z)",
+   "骨骼/相机角度归零(&Z)"
+  ],
+  [
+   "0x12acb0",
+   "delete unused frame(&D)",
+   "删除无用帧(&D)"
+  ],
+  [
+   "0x12acc8",
+   "select all camera frame(&C)",
+   "全选相机帧(&C)"
+  ],
+  [
+   "0x12ace8",
+   "select all light frame(&L)",
+   "全选照明帧(&L)"
+  ],
+  [
+   "0x12ad08",
+   "select all self shadow frame(&S)",
+   "全选自阴影帧(&S)"
+  ],
+  [
+   "0x12ad30",
+   "select all gravity frame(&V)",
+   "全选重力帧(&V)"
+  ],
+  [
+   "0x12ad50",
+   "select all accessory frame(&A)",
+   "全选配件帧(&A)"
+  ],
+  [
+   "0x12ad70",
+   "multiply of camera frame position-angle(&G)",
+   "相机帧位置角度倍增(&G)"
+  ],
+  [
+   "0x12ada0",
+   "select all bone frame(&N)",
+   "全选骨骼帧(&N)"
+  ],
+  [
+   "0x12adc0",
+   "select all facial frame(&E)",
+   "全选表情帧(&E)"
+  ],
+  [
+   "0x12ade0",
+   "select all disp/IK/OP frame(&M)",
+   "全选显示/IK/外亲帧(&M)"
+  ],
+  [
+   "0x12ae00",
+   "paste to different flame(F_key)",
+   "粘贴到其他帧(F键)"
+  ],
+  [
+   "0x12ae20",
+   "insert frame line(bone or camera)(I_key)",
+   "插入帧(骨骼或相机)(I键)"
+  ],
+  [
+   "0x12ae50",
+   "delete frame line(bone or camera)(K_key)",
+   "删除帧(骨骼或相机)(K键)"
+  ],
+  [
+   "0x12ae80",
+   "insert frame line(facial or light)(U_key)",
+   "插入帧(表情或照明)(U键)"
+  ],
+  [
+   "0x12aeb0",
+   "delete frame line(facial or light)(J_key)",
+   "删除帧(表情或照明)(J键)"
+  ],
+  [
+   "0x12aee0",
+   "multiply of bone frame position-angle(R_key)",
+   "骨骼帧位置角度倍增(R键)"
+  ],
+  [
+   "0x12af10",
+   "multiply of facial expression(&T)",
+   "表情幅度倍增(&T)"
+  ],
+  [
+   "0x12af38",
+   "apply center position bias(&B)",
+   "中心位置偏移(&B)"
+  ],
+  [
+   "0x12af58",
+   "view(&V)",
+   "视图(&V)"
+  ],
+  [
+   "0x12af68",
+   "screen size(&O)",
+   "输出尺寸(&O)"
+  ],
+  [
+   "0x12af78",
+   "separate window(&W)",
+   "独立窗口(&W)"
+  ],
+  [
+   "0x12af90",
+   "to the fore(&F)",
+   "窗口置顶(&F)"
+  ],
+  [
+   "0x12afa0",
+   "camera & lighting tracking(&C)",
+   "相机照明跟随(&C)"
+  ],
+  [
+   "0x12afc0",
+   "information display(&D)",
+   "信息显示(&D)"
+  ],
+  [
+   "0x12afd8",
+   "display coordinate axis(&G)",
+   "显示坐标轴(&G)"
+  ],
+  [
+   "0x12aff8",
+   "display ground shadow(&S)",
+   "显示地面阴影(&S)"
+  ],
+  [
+   "0x12b018",
+   "ground shadow color(&X)",
+   "地面阴影颜色(&X)"
+  ],
+  [
+   "0x12b030",
+   "transparent ground shadow(&T)",
+   "地面阴影透明化(&T)"
+  ],
+  [
+   "0x12b050",
+   "character transparent mode(V_key)",
+   "角色半透明(V键)"
+  ],
+  [
+   "0x12b078",
+   "character Non-display mode(&A)",
+   "模型隐藏(&A)"
+  ],
+  [
+   "0x12b098",
+   "thickness of edge line(&E)",
+   "边缘线粗细(&E)"
+  ],
+  [
+   "0x12b0b8",
+   "edge line color(&B)",
+   "边缘线颜色(&B)"
+  ],
+  [
+   "0x12b0d0",
+   "anti-aliasing(&H)",
+   "抗锯齿(&H)"
+  ],
+  [
+   "0x12b0e8",
+   "mipmap(anisotropic)(&M)",
+   "各向异性过滤(&M)"
+  ],
+  [
+   "0x12b100",
+   "self-shadow(&P)",
+   "自阴影(&P)"
+  ],
+  [
+   "0x12b110",
+   "wire frame(&R)",
+   "线框显示(&R)"
+  ],
+  [
+   "0x12b120",
+   "fps no limit",
+   "帧率不限"
+  ],
+  [
+   "0x12b130",
+   "max fps restricted to 30fps",
+   "限制30帧"
+  ],
+  [
+   "0x12b150",
+   "max fps restricted to 60fps",
+   "限制60帧"
+  ],
+  [
+   "0x12b170",
+   "save CPU power",
+   "节能模式"
+  ],
+  [
+   "0x12b180",
+   "background(&B)",
+   "背景(&B)"
+  ],
+  [
+   "0x12b190",
+   "accessories edit(&A)",
+   "配件编辑(&A)"
+  ],
+  [
+   "0x12b1a8",
+   "model draw order(&O)",
+   "模型绘制顺序(&O)"
+  ],
+  [
+   "0x12b1c0",
+   "model calculate order(&C)",
+   "模型计算顺序(&C)"
+  ],
+  [
+   "0x12b1e0",
+   "black background(&D)",
+   "背景变黑(&D)"
+  ],
+  [
+   "0x12b1f8",
+   "load background AVI file(&L)",
+   "读取背景AVI(&L)"
+  ],
+  [
+   "0x12b218",
+   "load background picture file(&R)",
+   "读取背景图片(&R)"
+  ],
+  [
+   "0x12b240",
+   "show background AVI file(&A)",
+   "显示背景AVI(&A)"
+  ],
+  [
+   "0x12b260",
+   "show background picture file(&P)",
+   "显示背景图片(&P)"
+  ],
+  [
+   "0x12b288",
+   "screen capture mode OFF(&V)",
+   "屏幕捕获关闭(&V)"
+  ],
+  [
+   "0x12b2a8",
+   "ON.mode01(&M)",
+   "开模式1(&M)"
+  ],
+  [
+   "0x12b2b8",
+   "ON.mode02(&N)",
+   "开模式2(&N)"
+  ],
+  [
+   "0x12b2c8",
+   "ON.mode03(&B)",
+   "开模式3(&B)"
+  ],
+  [
+   "0x12b2d8",
+   "facial expression(&M)",
+   "表情(&M)"
+  ],
+  [
+   "0x12b2f0",
+   "delete all mouse frame",
+   "删除全部口型帧"
+  ],
+  [
+   "0x12b308",
+   "lip-sync with .VSQ file",
+   "VSQ口型同步"
+  ],
+  [
+   "0x12b320",
+   "time shifting mouse frame",
+   "口型帧时间偏移"
+  ],
+  [
+   "0x12b340",
+   "delete all eye frame",
+   "删除全部眼帧"
+  ],
+  [
+   "0x12b358",
+   "randomly register blinking",
+   "随机登记眨眼"
+  ],
+  [
+   "0x12b378",
+   "delete all eyebrow frame",
+   "删除全部眉帧"
+  ],
+  [
+   "0x12b398",
+   "reset all facial value",
+   "重置全部表情"
+  ],
+  [
+   "0x12b3b0",
+   "regist all facial frame(H_key)",
+   "登记全部表情帧(H键)"
+  ],
+  [
+   "0x12b3d0",
+   "physical operation(&P)",
+   "物理运算(&P)"
+  ],
+  [
+   "0x12b3e8",
+   "on/off mode(&O)",
+   "开关模式(&O)"
+  ],
+  [
+   "0x12b3f8",
+   "anytime(&E)",
+   "常时(&E)"
+  ],
+  [
+   "0x12b408",
+   "trace mode(&T)",
+   "追踪模式(&T)"
+  ],
+  [
+   "0x12b418",
+   "no calculation(&N)",
+   "不运算(&N)"
+  ],
+  [
+   "0x12b430",
+   "playtime use on/off mode(&P)",
+   "播放时用开关模式(&P)"
+  ],
+  [
+   "0x12b450",
+   "display bodies(&D)",
+   "显示刚体(&D)"
+  ],
+  [
+   "0x12b468",
+   "gravity setting(&G)",
+   "重力设置(&G)"
+  ],
+  [
+   "0x12b480",
+   "initialize bodies position(&I)",
+   "刚体位置初始化(&I)"
+  ],
+  [
+   "0x12b4a0",
+   "floor(&F)",
+   "地板(&F)"
+  ],
+  [
+   "0x12b4b0",
+   "select physical bone(&B)",
+   "选择物理影响骨骼(&B)"
+  ],
+  [
+   "0x12b4d0",
+   "select physics ON frame(X mark)(&X)",
+   "选择物理ON帧(X标记)(&X)"
+  ],
+  [
+   "0x12b4f8",
+   "change physics ON/OFF frame(&C)",
+   "物理ON/OFF帧转换(&C)"
+  ],
+  [
+   "0x12b518",
+   "about physical engine(&A)",
+   "关于物理引擎(&A)"
+  ],
+  [
+   "0x12b538",
+   "motion capture(&K)",
+   "动作捕获(&K)"
+  ],
+  [
+   "0x12b560",
+   "capture(&C)",
+   "捕获(&C)"
+  ],
+  [
+   "0x12b570",
+   "L-R reversing(&R)",
+   "左右反转(&R)"
+  ],
+  [
+   "0x12b588",
+   "initialize lost bone(&L)",
+   "丢失骨骼初始化(&L)"
+  ],
+  [
+   "0x12b5a8",
+   "display red man(&D)",
+   "显示红人(&D)"
+  ],
+  [
+   "0x12b5c0",
+   "load oni-file(&O)",
+   "读取oni文件(&O)"
+  ],
+  [
+   "0x12b5d8",
+   "help(&H)",
+   "帮助(&H)"
+  ],
+  [
+   "0x12b5e8",
+   "Japanese Mode(&J)",
+   "日语模式(&J)"
+  ],
+  [
+   "0x12b600",
+   "enhance model(&M)",
+   "模型扩展(&M)"
+  ],
+  [
+   "0x12b618",
+   "edit English name(&E)",
+   "编辑英文名(&E)"
+  ],
+  [
+   "0x12b630",
+   "toon texture(&T)",
+   "卡通贴图变更(&T)"
+  ],
+  [
+   "0x12b648",
+   "physics model(&B)",
+   "物理模型编辑(&B)"
+  ],
+  [
+   "0x12b660",
+   "save enhanced model(&P)",
+   "保存扩展模型(&P)"
+  ],
+  [
+   "0x12b678",
+   "restore texture(&R)",
+   "贴图重读(&R)"
+  ],
+  [
+   "0x12b690",
+   "About(&A)",
+   "关于(&A)"
+  ],
+  [
+   "0x12c0c0",
+   "camera light accessary",
+   "相机 照明 配件"
+  ],
+  [
+   "0x12c0d8",
+   "angle",
+   "角度"
+  ],
+  [
+   "0x12c220",
+   "frame manipulation",
+   "帧操作"
+  ],
+  [
+   "0x12c250",
+   "Interpolation curve",
+   "插值曲线"
+  ],
+  [
+   "0x12c264",
+   "auto",
+   "自动"
+  ],
+  [
+   "0x12c290",
+   "bone/frame manipulation",
+   "骨骼/帧操作"
+  ],
+  [
+   "0x12c2c0",
+   "model manipulation",
+   "模型操作"
+  ],
+  [
+   "0x12c2d4",
+   "disp",
+   "显示"
+  ],
+  [
+   "0x12c2f4",
+   "ON",
+   "开"
+  ],
+  [
+   "0x12c2f8",
+   "OFF",
+   "关"
+  ],
+  [
+   "0x12c300",
+   "view angle ",
+   "视角 "
+  ],
+  [
+   "0x12c310",
+   "follow bone",
+   "跟随骨骼"
+  ],
+  [
+   "0x12c390",
+   "light manipulation",
+   "照明操作"
+  ],
+  [
+   "0x12c450",
+   "self_shadow manipulation",
+   "自阴影操作"
+  ],
+  [
+   "0x12c470",
+   "shadow range",
+   "阴影范围"
+  ],
+  [
+   "0x12c480",
+   "detail",
+   "细节"
+  ],
+  [
+   "0x12c488",
+   "far",
+   "远"
+  ],
+  [
+   "0x12c4d0",
+   "accessory manipulation",
+   "配件操作"
+  ],
+  [
+   "0x12c4e8",
+   "Rx",
+   "RX"
+  ],
+  [
+   "0x12c4ec",
+   "Ry",
+   "RY"
+  ],
+  [
+   "0x12c4f0",
+   "Rz",
+   "RZ"
+  ],
+  [
+   "0x12c4f4",
+   "Si",
+   "SI"
+  ],
+  [
+   "0x12c4f8",
+   "Tr",
+   "TR"
+  ],
+  [
+   "0x12c500",
+   "display",
+   "显示"
+  ],
+  [
+   "0x12c528",
+   "view",
+   "视图"
+  ],
+  [
+   "0x12c530",
+   "model",
+   "模型"
+  ],
+  [
+   "0x12c538",
+   "bone",
+   "骨骼"
+  ],
+  [
+   "0x12c558",
+   "repeat",
+   "循环"
+  ],
+  [
+   "0x12c560",
+   "from flame",
+   "起始帧"
+  ],
+  [
+   "0x12c570",
+   "stop flame",
+   "结束帧"
+  ],
+  [
+   "0x12c5ac",
+   "vol",
+   "音"
+  ],
+  [
+   "0x12e9c4",
+   "About",
+   "关于"
+  ],
+  [
+   "0x12f754",
+   "save",
+   "保存"
+  ],
+  [
+   "0x1302c0",
+   "width",
+   "宽度"
+  ],
+  [
+   "0x1302c8",
+   "height",
+   "高度"
+  ]
+ ],
+ "utf16": [
+  [
+   "0x18a02a",
+   "file(&F)",
+   "文件(&F)"
+  ],
+  [
+   "0x18a040",
+   "new(&N)",
+   "新(&N)"
+  ],
+  [
+   "0x18a054",
+   "open(&O)",
+   "打开(&O)"
+  ],
+  [
+   "0x18a06a",
+   "save(&S)",
+   "保存(&S)"
+  ],
+  [
+   "0x18a080",
+   "save as(&A)",
+   "另存为(&A)"
+  ],
+  [
+   "0x18a0a2",
+   "render to AVI file(&V)",
+   "导出AVI视频(&V)"
+  ],
+  [
+   "0x18a0d4",
+   "render to picture file(&B)",
+   "导出图片序列(&B)"
+  ],
+  [
+   "0x18a114",
+   "load pose data(&P)",
+   "读取姿势数据(&P)"
+  ],
+  [
+   "0x18a13e",
+   "save pose data(&Q)",
+   "保存姿势数据(&Q)"
+  ],
+  [
+   "0x18a16e",
+   "load motion data(&M)",
+   "读取动作数据(&M)"
+  ],
+  [
+   "0x18a19c",
+   "save motion data(&L)",
+   "保存动作数据(&L)"
+  ],
+  [
+   "0x18a1d0",
+   "load WAV file(&W)",
+   "读取WAV音频(&W)"
+  ],
+  [
+   "0x18a1f8",
+   "play WAV with frame(&F)",
+   "逐帧播放WAV(&F)"
+  ],
+  [
+   "0x18a22c",
+   "not play WAV file(&D)",
+   "不播放WAV(&D)"
+  ],
+  [
+   "0x18a262",
+   "set default folder to previous(&E)",
+   "默认目录设为上次位置(&E)"
+  ],
+  [
+   "0x18a2b2",
+   "Exit(&X)",
+   "退出(&X)"
+  ],
+  [
+   "0x18a2c6",
+   "edit(&D)",
+   "编辑(&D)"
+  ],
+  [
+   "0x18a2dc",
+   "bone camera numeric input(&O)",
+   "骨骼/相机数值输入(&O)"
+  ],
+  [
+   "0x18a31c",
+   "bone camera angle initialize(&Z)",
+   "骨骼/相机角度归零(&Z)"
+  ],
+  [
+   "0x18a368",
+   "delete unused frame(&D)",
+   "删除无用帧(&D)"
+  ],
+  [
+   "0x18a3a2",
+   "select all camera frame(&C)",
+   "全选相机帧(&C)"
+  ],
+  [
+   "0x18a3de",
+   "select all light frame(&L)",
+   "全选照明帧(&L)"
+  ],
+  [
+   "0x18a418",
+   "select all self shadow frame(&S)",
+   "全选自阴影帧(&S)"
+  ],
+  [
+   "0x18a45e",
+   "select all gravity frame(&V)",
+   "全选重力帧(&V)"
+  ],
+  [
+   "0x18a49c",
+   "select all accessory frame(&A)",
+   "全选配件帧(&A)"
+  ],
+  [
+   "0x18a4e4",
+   "multiply of camera frame position-angle(&G)",
+   "相机帧位置角度倍增(&G)"
+  ],
+  [
+   "0x18a546",
+   "select all bone frame(&N)",
+   "全选骨骼帧(&N)"
+  ],
+  [
+   "0x18a57e",
+   "select all facial frame(&E)",
+   "全选表情帧(&E)"
+  ],
+  [
+   "0x18a5ba",
+   "select all disp/IK/OP frame(&M)",
+   "全选显示/IK/外亲帧(&M)"
+  ],
+  [
+   "0x18a604",
+   "paste to different flame(F_key)",
+   "粘贴到其他帧(F键)"
+  ],
+  [
+   "0x18a64e",
+   "insert frame line(bone or camera)(I_key)",
+   "插入帧(骨骼或相机)(I键)"
+  ],
+  [
+   "0x18a6a4",
+   "delete frame line(bone or camera)(K_key)",
+   "删除帧(骨骼或相机)(K键)"
+  ],
+  [
+   "0x18a6fa",
+   "insert frame line(facial or light)(U_key)",
+   "插入帧(表情或照明)(U键)"
+  ],
+  [
+   "0x18a752",
+   "delete frame line(facial or light)(J_key)",
+   "删除帧(表情或照明)(J键)"
+  ],
+  [
+   "0x18a7b0",
+   "multiply of bone frame position-angle(R_key)",
+   "骨骼帧位置角度倍增(R键)"
+  ],
+  [
+   "0x18a80e",
+   "multiply of facial expression(&T)",
+   "表情幅度倍增(&T)"
+  ],
+  [
+   "0x18a85c",
+   "apply center position bias(&B)",
+   "中心位置偏移(&B)"
+  ],
+  [
+   "0x18a89c",
+   "view(&V)",
+   "视图(&V)"
+  ],
+  [
+   "0x18a8b2",
+   "screen size(&O)",
+   "输出尺寸(&O)"
+  ],
+  [
+   "0x18a8dc",
+   "separate window(&W)",
+   "独立窗口(&W)"
+  ],
+  [
+   "0x18a908",
+   "to the fore(&F)",
+   "窗口置顶(&F)"
+  ],
+  [
+   "0x18a932",
+   "camera & lighting tracking(&C)",
+   "相机照明跟随(&C)"
+  ],
+  [
+   "0x18a97a",
+   "information display(&D)",
+   "信息显示(&D)"
+  ],
+  [
+   "0x18a9ae",
+   "display coordinate axis(&G)",
+   "显示坐标轴(&G)"
+  ],
+  [
+   "0x18a9f0",
+   "display ground shadow(&S)",
+   "显示地面阴影(&S)"
+  ],
+  [
+   "0x18aa28",
+   "ground shadow color(&X)",
+   "地面阴影颜色(&X)"
+  ],
+  [
+   "0x18aa5c",
+   "transparent ground shadow(&T)",
+   "地面阴影透明化(&T)"
+  ],
+  [
+   "0x18aaa2",
+   "character transparent mode(V_key)",
+   "角色半透明(V键)"
+  ],
+  [
+   "0x18aaea",
+   "character Non-display mode(&A)",
+   "模型隐藏(&A)"
+  ],
+  [
+   "0x18ab32",
+   "thickness of edge line(&E)",
+   "边缘线粗细(&E)"
+  ],
+  [
+   "0x18ab6c",
+   "edge line color(&B)",
+   "边缘线颜色(&B)"
+  ],
+  [
+   "0x18ab9e",
+   "anti-aliasing(&H)",
+   "抗锯齿(&H)"
+  ],
+  [
+   "0x18abcc",
+   "mipmap(anisotropic)(&M)",
+   "各向异性过滤(&M)"
+  ],
+  [
+   "0x18ac06",
+   "self-shadow(&P)",
+   "自阴影(&P)"
+  ],
+  [
+   "0x18ac30",
+   "wire frame(&R)",
+   "线框显示(&R)"
+  ],
+  [
+   "0x18ac58",
+   "full screen(Alt+Enter)",
+   "全屏显示(Alt+Enter)"
+  ],
+  [
+   "0x18ac90",
+   "fps no limit",
+   "帧率不限"
+  ],
+  [
+   "0x18acae",
+   "max fps restricted to 30fps",
+   "限制30帧"
+  ],
+  [
+   "0x18acea",
+   "max fps restricted to 60fps",
+   "限制60帧"
+  ],
+  [
+   "0x18ad2c",
+   "save CPU power",
+   "节能模式"
+  ],
+  [
+   "0x18ad4c",
+   "background(&B)",
+   "背景(&B)"
+  ],
+  [
+   "0x18ad6e",
+   "accessories edit(&A)",
+   "配件编辑(&A)"
+  ],
+  [
+   "0x18ad9c",
+   "model draw order(&O)",
+   "模型绘制顺序(&O)"
+  ],
+  [
+   "0x18adca",
+   "model calculate order(&C)",
+   "模型计算顺序(&C)"
+  ],
+  [
+   "0x18ae08",
+   "black background(&D)",
+   "背景变黑(&D)"
+  ],
+  [
+   "0x18ae3c",
+   "load background AVI file(&L)",
+   "读取背景AVI(&L)"
+  ],
+  [
+   "0x18ae7a",
+   "load background picture file(&R)",
+   "读取背景图片(&R)"
+  ],
+  [
+   "0x18aec6",
+   "show background AVI file(&A)",
+   "显示背景AVI(&A)"
+  ],
+  [
+   "0x18af04",
+   "show background picture file(&P)",
+   "显示背景图片(&P)"
+  ],
+  [
+   "0x18af50",
+   "screen capture mode OFF(&V)",
+   "屏幕捕获关闭(&V)"
+  ],
+  [
+   "0x18af8c",
+   "ON.mode01(&M)",
+   "开模式1(&M)"
+  ],
+  [
+   "0x18afac",
+   "ON.mode02(&N)",
+   "开模式2(&N)"
+  ],
+  [
+   "0x18afcc",
+   "ON.mode03(&B)",
+   "开模式3(&B)"
+  ],
+  [
+   "0x18afea",
+   "facial expression(&M)",
+   "表情(&M)"
+  ],
+  [
+   "0x18b01a",
+   "delete all mouse frame",
+   "删除全部口型帧"
+  ],
+  [
+   "0x18b04c",
+   "lip-sync with .VSQ file",
+   "VSQ口型同步"
+  ],
+  [
+   "0x18b080",
+   "time shifting mouse frame",
+   "口型帧时间偏移"
+  ],
+  [
+   "0x18b0be",
+   "delete all eye frame",
+   "删除全部眼帧"
+  ],
+  [
+   "0x18b0ec",
+   "randomly register blinking",
+   "随机登记眨眼"
+  ],
+  [
+   "0x18b12c",
+   "delete all eyebrow frame",
+   "删除全部眉帧"
+  ],
+  [
+   "0x18b168",
+   "reset all facial value",
+   "重置全部表情"
+  ],
+  [
+   "0x18b1a0",
+   "regist all facial frame(H_key)",
+   "登记全部表情帧(H键)"
+  ],
+  [
+   "0x18b1e0",
+   "physical operation(&P)",
+   "物理运算(&P)"
+  ],
+  [
+   "0x18b212",
+   "on/off mode(&O)",
+   "开关模式(&O)"
+  ],
+  [
+   "0x18b236",
+   "anytime(&E)",
+   "常时(&E)"
+  ],
+  [
+   "0x18b252",
+   "trace mode(&T)",
+   "追踪模式(&T)"
+  ],
+  [
+   "0x18b274",
+   "no calculation(&N)",
+   "不运算(&N)"
+  ],
+  [
+   "0x18b2a4",
+   "playtime use on/off mode(&P)",
+   "播放时用开关模式(&P)"
+  ],
+  [
+   "0x18b2e8",
+   "display bodies(&D)",
+   "显示刚体(&D)"
+  ],
+  [
+   "0x18b318",
+   "gravity setting(&G)",
+   "重力设置(&G)"
+  ],
+  [
+   "0x18b344",
+   "initialize bodies position(&I)",
+   "刚体位置初始化(&I)"
+  ],
+  [
+   "0x18b38c",
+   "floor(&F)",
+   "地板(&F)"
+  ],
+  [
+   "0x18b3aa",
+   "select physical bone(&B)",
+   "选择物理影响骨骼(&B)"
+  ],
+  [
+   "0x18b3e0",
+   "select physics ON frame(X mark)(&X)",
+   "选择物理ON帧(X标记)(&X)"
+  ],
+  [
+   "0x18b42c",
+   "change physics ON/OFF frame(&C)",
+   "物理ON/OFF帧转换(&C)"
+  ],
+  [
+   "0x18b476",
+   "about physical engine(&A)",
+   "关于物理引擎(&A)"
+  ],
+  [
+   "0x18b4ac",
+   "motion capture(&K)",
+   "动作捕获(&K)"
+  ],
+  [
+   "0x18b4f6",
+   "capture(&C)",
+   "捕获(&C)"
+  ],
+  [
+   "0x18b518",
+   "L-R reversing(&R)",
+   "左右反转(&R)"
+  ],
+  [
+   "0x18b540",
+   "initialize lost bone(&L)",
+   "丢失骨骼初始化(&L)"
+  ],
+  [
+   "0x18b576",
+   "display red man(&D)",
+   "显示红人(&D)"
+  ],
+  [
+   "0x18b5a8",
+   "load oni-file(&O)",
+   "读取oni文件(&O)"
+  ],
+  [
+   "0x18b5ce",
+   "help(&H)",
+   "帮助(&H)"
+  ],
+  [
+   "0x18b5e4",
+   "Japanese Mode(&J)",
+   "日语模式(&J)"
+  ],
+  [
+   "0x18b610",
+   "enhance model(&M)",
+   "模型扩展(&M)"
+  ],
+  [
+   "0x18b638",
+   "edit English name(&E)",
+   "编辑英文名(&E)"
+  ],
+  [
+   "0x18b668",
+   "toon texture(&T)",
+   "卡通贴图变更(&T)"
+  ],
+  [
+   "0x18b68e",
+   "physics model(&B)",
+   "物理模型编辑(&B)"
+  ],
+  [
+   "0x18b6bc",
+   "save enhanced model(&P)",
+   "保存扩展模型(&P)"
+  ],
+  [
+   "0x18b6f6",
+   "restore texture(&R)",
+   "贴图重读(&R)"
+  ],
+  [
+   "0x18b728",
+   "About(&A)",
+   "关于(&A)"
+  ],
+  [
+   "0x18b75a",
+   "バイアス付加",
+   "偏移附加"
+  ],
+  [
+   "0x18b868",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18ba54",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18baa6",
+   "出力画面サイズ変更",
+   "输出画面尺寸变更"
+  ],
+  [
+   "0x18bb78",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18bca0",
+   "Pixel",
+   "像素"
+  ],
+  [
+   "0x18bcfc",
+   "fps",
+   "帧"
+  ],
+  [
+   "0x18bf64",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18bfb6",
+   "シフトするﾌﾚｰﾑ数",
+   "偏移帧数"
+  ],
+  [
+   "0x18c020",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18c14c",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18c19e",
+   "ｶﾒﾗﾌﾚｰﾑ位置角度補正",
+   "相机帧位置角度修正"
+  ],
+  [
+   "0x18c6a4",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18c83a",
+   "アクセサリ設定",
+   "配件设置"
+  ],
+  [
+   "0x18ca28",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18ce84",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18cfac",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18d38c",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18d62c",
+   "距離",
+   "距离"
+  ],
+  [
+   "0x18d670",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18d7f4",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18d818",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x18d8f4",
+   "frame",
+   "帧"
+  ],
+  [
+   "0x18d97c",
+   "Bone",
+   "骨骼"
+  ],
+  [
+   "0x18da04",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18da28",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x18da9c",
+   "width",
+   "宽度"
+  ],
+  [
+   "0x18dac8",
+   "height",
+   "高度"
+  ],
+  [
+   "0x18db34",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18db58",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x18dc58",
+   "Pixel",
+   "像素"
+  ],
+  [
+   "0x18dcb8",
+   "fps",
+   "帧"
+  ],
+  [
+   "0x18df50",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18df74",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x18e01c",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18e040",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x18e164",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18e188",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x18e234",
+   "camera",
+   "相机"
+  ],
+  [
+   "0x18e404",
+   "angle",
+   "角度"
+  ],
+  [
+   "0x18e6fc",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18e720",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x18e8b2",
+   "accessory",
+   "配件"
+  ],
+  [
+   "0x18e9b8",
+   "up",
+   "上"
+  ],
+  [
+   "0x18e9dc",
+   "down",
+   "下"
+  ],
+  [
+   "0x18ead0",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18eaf4",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x18ed88",
+   "angle",
+   "角度"
+  ],
+  [
+   "0x18ef58",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18ef7c",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x18f0ac",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18f0d0",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x18f4e4",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18f508",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x18f814",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18f838",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x18f8d8",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18fc50",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x18ffa8",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x19033c",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x190360",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x1906cc",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x190844",
+   "Bone",
+   "骨骼"
+  ],
+  [
+   "0x190ae0",
+   "回転 ｘ",
+   "旋转 X"
+  ],
+  [
+   "0x1912b0",
+   "回転 ｘ",
+   "旋转 X"
+  ],
+  [
+   "0x191380",
+   "回転 ｘ",
+   "旋转 X"
+  ],
+  [
+   "0x1917b4",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x1917d8",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x191804",
+   "Rigid Bodies",
+   "刚体"
+  ],
+  [
+   "0x19183c",
+   "add",
+   "添加"
+  ],
+  [
+   "0x191864",
+   "delete",
+   "删除"
+  ],
+  [
+   "0x191890",
+   "copy",
+   "复制"
+  ],
+  [
+   "0x1918b8",
+   "paste",
+   "粘贴"
+  ],
+  [
+   "0x191904",
+   "name",
+   "名称"
+  ],
+  [
+   "0x191a9c",
+   "height",
+   "高度"
+  ],
+  [
+   "0x191b68",
+   "pos x",
+   "位置X"
+  ],
+  [
+   "0x191c3c",
+   "rot  x",
+   "旋转X"
+  ],
+  [
+   "0x191d10",
+   "Data",
+   "数据"
+  ],
+  [
+   "0x191ff0",
+   "Constraints",
+   "约束"
+  ],
+  [
+   "0x192028",
+   "add",
+   "添加"
+  ],
+  [
+   "0x192070",
+   "delete",
+   "删除"
+  ],
+  [
+   "0x19209c",
+   "copy",
+   "复制"
+  ],
+  [
+   "0x1920c4",
+   "paste",
+   "粘贴"
+  ],
+  [
+   "0x1920f0",
+   "Data",
+   "数据"
+  ],
+  [
+   "0x192138",
+   "name",
+   "名称"
+  ],
+  [
+   "0x1921f8",
+   "pos x",
+   "位置X"
+  ],
+  [
+   "0x192404",
+   "pos x",
+   "位置X"
+  ],
+  [
+   "0x1924d8",
+   "rot  x",
+   "旋转X"
+  ],
+  [
+   "0x1925ac",
+   "rot  x",
+   "旋转X"
+  ],
+  [
+   "0x192950",
+   "Rigid Bodies",
+   "刚体"
+  ],
+  [
+   "0x192988",
+   "Constraints",
+   "约束"
+  ],
+  [
+   "0x192d38",
+   "register",
+   "登记"
+  ],
+  [
+   "0x192d68",
+   "close",
+   "关闭"
+  ],
+  [
+   "0x193120",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x193244",
+   "up",
+   "上"
+  ],
+  [
+   "0x193268",
+   "down",
+   "下"
+  ],
+  [
+   "0x193290",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x1932b4",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x193c60",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x193d8c",
+   "up",
+   "上"
+  ],
+  [
+   "0x193db0",
+   "down",
+   "下"
+  ],
+  [
+   "0x193dd8",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x193dfc",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x193f7c",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x194128",
+   "OK",
+   "确定"
+  ],
+  [
+   "0x19414c",
+   "cancel",
+   "取消"
+  ],
+  [
+   "0x194240",
+   "このモデルを飛ばして次のデータを読み込む",
+   "跳过此模型并读取下一份数据"
+  ],
+  [
+   "0x1942ce",
+   "pmm ver.2.0 load",
+   "读取 pmm ver.2.0"
+  ],
+  [
+   "0x19457c",
+   "このモデルを飛ばして次のデータを読み込む",
+   "跳过此模型并读取下一份数据"
+  ],
+  [
+   "0x19460a",
+   "pmm ver.2.0 load",
+   "读取 pmm ver.2.0"
+  ]
+ ],
+ "font": [
+  [
+   "0x12c5b8",
+   "Arial",
+   "宋体"
+  ],
+  [
+   "0x12a4ec",
+   "Tahoma",
+   "宋体"
+  ],
+  [
+   "0x25de7",
+   "SHIFTJIS",
+   "GB2312"
+  ],
+  [
+   "0x605b6",
+   "SHIFTJIS",
+   "GB2312"
+  ],
+  [
+   "0x6074e",
+   "SHIFTJIS",
+   "GB2312"
+  ]
+ ]
+}

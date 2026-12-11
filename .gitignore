@@ -1,0 +1,11 @@
+*.png
+*.jpg
+*.csv
+*.xlsx
+*.log
+*.res
+*.obj
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
