@@ -9,3 +9,10 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+*.zip
+
+# MMD rewrites these on every run (recent folders, MME autosave).
+# Keep them tracked but ignore local changes.
+bin/Data/mmconfig.ini
+bin/MMEffect.ini
